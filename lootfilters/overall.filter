@@ -63,6 +63,7 @@
 #   [0301] event-specific things (speedruns etc)
 #   [0302] cheap extra socket / quality
 #   [0303] expensive extra socket / quality
+#   [0304] rewards from Corrupted Precursor Beacon
 # [[0400]] White items for unique craft
 # [[0500]] High itemLevel bases
 #   [0501] DropLevel overcap
@@ -654,6 +655,22 @@ Quality >= 21
 Rarity <= Rare
 style-charm-quality
 SetFontSize 40
+
+#   [0304] rewards from Corrupted Precursor Beacon
+
+Show
+Class "Amulet"
+Rarity Magic
+Identified True
+HasExplicitMod == "of the Sorcerer" "of the Overseer"
+style-orb-div-purple
+
+Show
+Class "Amulet"
+Rarity Magic
+Identified True
+HasExplicitMod == "of Battle" "of the Sharpshooter"
+style-orb-div
 
 #--------------------------
 # [[0400]] White items for unique craft:
@@ -2663,11 +2680,12 @@ style-orb-div-purple
 # Abyss Tablet
 # Fury of the King, Ashbark Talisman
 # Cleric Vestments, The Mutable Star
+# Aberrant Sledge, Twisted Empyrean
 # ----------------------------------
 
 Show
 Rarity Unique
-BaseType == "Stone Tower Shield" "Thawing Charm" "Grand Visage" "Primed Quiver" "Vase Relic" "Furtive Wraps" "Altar Robe" "Ultimate Life Flask" "Ashbark Talisman" "Cleric Vestments"
+BaseType == "Stone Tower Shield" "Thawing Charm" "Grand Visage" "Primed Quiver" "Vase Relic" "Furtive Wraps" "Altar Robe" "Ultimate Life Flask" "Ashbark Talisman" "Cleric Vestments" "Aberrant Sledge"
 style-orb-div
 
 Show
@@ -3531,7 +3549,7 @@ MinimapIcon 2 Brown Star
 ## weapons:
 Show
 Rarity Unique
-BaseType == "Spiked Club" "Pointed Maul" "Totemic Greatclub" "Winged Spear" "Barbed Spear" "Helix Spear" "Crescent Quarterstaff" "Wyrm Quarterstaff" "Siphoning Wand" "Permafrost Staff" "Crude Bow" "Recurve Bow" "Composite Bow" "Dualstring Bow" "Heavy Bow" "Tense Crossbow" "Fanatic Bow" "Reflecting Staff" "Penetrating Quiver" "Familial Talisman" "Vicious Talisman" "Desolate Crossbow" "Heavy Bow" "Aberrant Sledge" "Perching Staff" "Trarthan Cannon" "Warding Quarterstaff" "Twisted Wand"
+BaseType == "Spiked Club" "Pointed Maul" "Totemic Greatclub" "Winged Spear" "Barbed Spear" "Helix Spear" "Crescent Quarterstaff" "Wyrm Quarterstaff" "Siphoning Wand" "Permafrost Staff" "Crude Bow" "Recurve Bow" "Composite Bow" "Dualstring Bow" "Heavy Bow" "Tense Crossbow" "Fanatic Bow" "Reflecting Staff" "Penetrating Quiver" "Familial Talisman" "Vicious Talisman" "Desolate Crossbow" "Heavy Bow" "Perching Staff" "Trarthan Cannon" "Warding Quarterstaff" "Twisted Wand"
 style-uniq-tier-a
 
 ## armors:
@@ -4237,7 +4255,7 @@ SetBackgroundColor 65 20 80 200
 PlayAlertSound 2 300
 PlayEffect Blue
 SetFontSize 40
-MinimapIcon 1 Blue Square
+MinimapIcon 1 Purple Circle
 
 Show
 Class "Trial Coin" "Inscribed Ultimatum"
@@ -4250,7 +4268,7 @@ PlayAlertSound 2 300
 PlayEffect White
 SetFontSize 40
 PlayEffect Blue
-MinimapIcon 1 Blue Square
+MinimapIcon 1 Purple Circle
 
 Show
 Class "Trial Coin"
@@ -4263,7 +4281,7 @@ SetBackgroundColor 65 20 80 200
 PlayAlertSound 2 200
 PlayEffect Orange
 SetFontSize 40
-MinimapIcon 1 Purple Square
+MinimapIcon 1 Purple Circle
 
 ## filter-rarity
 #Hide
@@ -4276,7 +4294,7 @@ MinimapIcon 1 Purple Square
 #SetBackgroundColor 65 20 80 200
 #PlayAlertSound 2 200
 #PlayEffect White
-#MinimapIcon 1 Purple Square
+#MinimapIcon 1 Purple Circle
 
 ## filter-nossf
 #Hide
@@ -4290,7 +4308,7 @@ MinimapIcon 1 Purple Square
 #SetBackgroundColor 65 20 80 200
 #PlayAlertSound 2 200
 #PlayEffect White
-#MinimapIcon 1 Purple Square
+#MinimapIcon 1 Purple Circle
 
 ## filter-nossf
 #Hide
@@ -4303,7 +4321,7 @@ MinimapIcon 1 Purple Square
 #SetBackgroundColor 65 20 80 200
 #PlayAlertSound 2 200
 #PlayEffect White
-#MinimapIcon 1 Purple Square
+#MinimapIcon 1 Purple Circle
 
 Show
 Class "Trial Coin" "Inscribed Ultimatum"
@@ -4311,9 +4329,9 @@ BaseType "Barya" "Ultimatum"
 SetTextColor 255 207 255
 SetBorderColor 255 207 255
 SetBackgroundColor 65 20 80 200
-PlayAlertSound 2 200
+PlayAlertSound 2 100
 PlayEffect White
-MinimapIcon 1 Purple Square
+MinimapIcon 1 Purple Circle
 
 #   [1502] Sekhemas: keys
 Show
@@ -5598,7 +5616,12 @@ style-orb-annul
 
 Show
 Class "Currency"
-BaseType "Revered Starlit Ore" "Warding Starlit Ore" "Veridical Starlit Ore" "Venerable Starlit Ore"
+BaseType "Warding Starlit Ore" "Veridical Starlit Ore"
+style-orb-annul-max
+
+Show
+Class "Currency"
+BaseType "Revered Starlit Ore" "Venerable Starlit Ore"
 style-orb-annul
 
 Show
