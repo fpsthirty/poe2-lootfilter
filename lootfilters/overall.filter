@@ -176,6 +176,12 @@ Import "MyOptionalRules.filter" Optional # for auto-implement your .filter-file 
 # [[0200]] Hide/Show stuff with specific names or affixes:
 #--------------------------
 
+Show
+Rarity Unique
+BaseType == "Unset Ring" # Bursting Decay / Attacks have added Physical damage equal to 3% of maximum Life [Drops from The Pale Angel at a Corrupted Nexus]
+DropLevel >= 44 # todo: currently, there is no way to filter by the required level (for this ring: required level 60)
+style-orb-div-purple
+
 # not to be confused with a staves
 Hide
 Class "Quarter"
@@ -209,7 +215,7 @@ AreaLevel < 71
 # filter-nossf filter-norarity
 Show
 UnidentifiedItemTier >= 4
-Class "Body" "Helmet" "Boots" "Gloves" "Shields" "Foci" "Talismans" "Sceptres" "Wands" "Staff"
+Class "Body" "Helmet" "Boots" "Gloves" "Shields" "Foci" "Talismans" "Sceptres" "Wands" "Staves"
 Quality >= 7
 Rarity <= Rare
 style-eq-quality
@@ -218,7 +224,7 @@ PlayAlertSound 10 200
 # filter-nossf filter-norarity
 Show
 UnidentifiedItemTier >= 4
-Class "Claws" "Daggers" "Flails" "One Hand Axes" "One Hand Maces" "One Hand Swords" "Sceptres" "Wands" "Staff" "Spears" "Quivers" "Foci" "Talismans" "Body" "Helmets" "Boots" "Gloves" "Shields" "Bucklers"
+Class "Claws" "Daggers" "Flails" "One Hand Axes" "One Hand Maces" "One Hand Swords" "Sceptres" "Wands" "Staves" "Spears" "Quivers" "Foci" "Talismans" "Body" "Helmets" "Boots" "Gloves" "Shields" "Bucklers"
 Rarity <= Rare
 DropLevel >= 75
 style-bg-translucent
@@ -226,7 +232,7 @@ style-bg-translucent
 # filter-nossf filter-norarity
 Show
 UnidentifiedItemTier >= 4
-Class "Claws" "Daggers" "Flails" "One Hand Axes" "One Hand Maces" "One Hand Swords" "Sceptres" "Wands" "Staff" "Spears" "Quivers" "Foci" "Talismans" "Body" "Helmets" "Boots" "Gloves" "Shields" "Bucklers"
+Class "Claws" "Daggers" "Flails" "One Hand Axes" "One Hand Maces" "One Hand Swords" "Sceptres" "Wands" "Staves" "Spears" "Quivers" "Foci" "Talismans" "Body" "Helmets" "Boots" "Gloves" "Shields" "Bucklers"
 Rarity <= Rare
 DropLevel < 75
 style-bg-translucent
@@ -359,7 +365,7 @@ ItemLevel >= 81
 style-orb-div
 
 Show
-Class "Staff"
+Class "Staves"
 BaseType "Ashen Staff" "Gelid Staff" "Voltaic Staff" "Spriggan Staff" "Pyrophyte Staff" "Chiming Staff" "Rending Staff" "Reaping Staff" "Icicle Staff" "Roaring Staff" "Paralysing Staff" "Sanctified Staff" "Dark Staff" "Ravenous Staff" "Permafrost Staff" "Reflecting Staff"
 Rarity Normal
 Corrupted False
@@ -445,7 +451,7 @@ Sockets >= 3
 style-orb-div-purple
 
 Show
-Class "Staff"
+Class "Staves"
 BaseType "Chiming Staff"
 Rarity Normal
 Corrupted False
@@ -625,7 +631,7 @@ style-eq-tier-b
 # ------------------
 # quality only:
 Show
-Class "Staff" "Wand"
+Class "Staves" "Wand"
 Quality >= 21
 Rarity <= Rare
 style-eq-quality
@@ -633,7 +639,7 @@ PlayAlertSound 10 200
 SetFontSize 40
 
 Show
-Class "Body" "Helmet" "Boots" "Gloves" "Shields" "Foci" "Talismans" "Wands" "Staff" "Sceptres"
+Class "Body" "Helmet" "Boots" "Gloves" "Shields" "Foci" "Talismans" "Wands" "Staves" "Sceptres"
 Quality >= 21
 Rarity <= Rare
 style-eq-quality
@@ -896,7 +902,7 @@ DropLevel >= 90
 style-orb-div-purple
 
 Show # todo bug report: "rules with "DropLevel < 17" and lower mistakenly affect Wands / Staves with reqLevel 70+" https://www.pathofexile.com/forum/view-thread/3880752
-Class "Staff"
+Class "Staves"
 BaseType "Reaping Staff"
 DropLevel >= 90
 style-orb-div-purple
@@ -917,7 +923,7 @@ style-eq-endgame
 
 # filter-mage
 Show
-Class "Staff"
+Class "Staves"
 BaseType "Reaping Staff"
 Rarity <= Rare
 ItemLevel >= 81
@@ -934,14 +940,14 @@ style-eq-endgame
 
 # filter-mage v0.4.0
 Show
-Class "Staff"
+Class "Staves"
 ItemLevel >= 81
 Rarity <= Rare
 style-eq-endgame
 
 # filter-mage
 Show
-Class "Staff"
+Class "Staves"
 BaseType "Reaping Staff"
 ItemLevel >= 81
 Rarity <= Rare
@@ -1123,11 +1129,6 @@ style-bg-translucent
 AreaLevel <= 40
 
 Hide
-Class "Quarter"
-style-bg-translucent
-Rarity Magic
-
-Hide
 Class "Quarterstaff"
 Rarity <= Magic
 style-bg-translucent
@@ -1144,7 +1145,7 @@ AreaLevel <= 20
 # filter-norarity
 Show
 Quality >= 1
-Class "Wand" "Sceptre" "Staff"
+Class "Wand" "Sceptre" "Staves"
 Rarity <= Rare
 AreaLevel < 75
 style-eq-quality
@@ -1213,7 +1214,7 @@ PlayAlertSound 10 100
 Show
 Quality >= 1
 Rarity <= Rare
-Class "Wand" "Sceptre" "Staff" "Talismans"
+Class "Wand" "Sceptre" "Staves" "Talismans"
 AreaLevel < 75
 style-eq-quality
 PlayAlertSound 2 100
@@ -1241,13 +1242,13 @@ AreaLevel >= 75
 AreaLevel <= 78
 
 # Hide # todo bug report: "rules with "DropLevel < 17" and lower mistakenly affect Wands / Staves with reqLevel 70+" https://www.pathofexile.com/forum/view-thread/3880752
-# Class "Wand" "Foci" "Talismans" # "Staff"
+# Class "Wand" "Foci" "Talismans" # "Staves"
 # Rarity <= Rare
 # DropLevel < 61
 # AreaLevel >= 71
 
 # Hide # todo bug report: "rules with "DropLevel < 17" and lower mistakenly affect Wands / Staves with reqLevel 70+" https://www.pathofexile.com/forum/view-thread/3880752
-# Class "Wand" "Foci" "Talismans" # "Staff"
+# Class "Wand" "Foci" "Talismans" # "Staves"
 # Rarity <= Rare
 # DropLevel < 65
 # AreaLevel >= 75
@@ -1299,7 +1300,7 @@ PlayAlertSound 16 300
 
 # filter-ssf-mage filter-norarity
 Show
-Class "Wand" "Staff"
+Class "Wand" "Staves"
 Rarity <= Rare
 style-bg-translucent
 AreaLevel < 78
@@ -1461,7 +1462,7 @@ style-gold
 #
 #Hide
 #Rarity <= Rare
-#Class "Body" "Helmet" "Boots" "Gloves" "Shields" "Quiver" "One Hand Mace" "Staff" "Quarter" "Bow" "Crossbow" "Wand" "Sceptre"
+#Class "Body" "Helmet" "Boots" "Gloves" "Shields" "Quiver" "One Hand Mace" "Staves" "Quarter" "Bow" "Crossbow" "Wand" "Sceptre"
 #AreaLevel >= 75
 #DropLevel <= 70
 #
@@ -1558,7 +1559,7 @@ AreaLevel >= 75
 
 #Hide # todo bug report: "rules with "DropLevel < 17" and lower mistakenly affect Wands / Staves with reqLevel 70+" https://www.pathofexile.com/forum/view-thread/3880752
 #Rarity <= Rare
-#Class "Wand" "Staff"
+#Class "Wand" "Staves"
 #DropLevel <= 64
 #AreaLevel >= 75
 
@@ -1579,7 +1580,7 @@ AreaLevel >= 75
 
 # filter-ssf-summoner
 Hide
-Class "Staff" "Wand"
+Class "Staves" "Wand"
 Rarity <= Rare
 AreaLevel >= 75
 
@@ -1765,18 +1766,13 @@ AreaLevel >= 71
 style-charm
 
 Hide
-Class "One Hand Mace" "One Hand Sword" "One Hand Sword" "Dagger" "Spear" "One Hand Axe" "Flail" "Trap" "Claw" "Quiver"
-Rarity <= Rare
-AreaLevel >= 71
-
-Hide
-Class "Bows" "Crossbows" "Quarterstaves" "Two Hand Axes" "Two Hand Maces" "Two Hand Swords"
+Class "Daggers" "Claws" "Quarter"
 Rarity <= Rare
 AreaLevel >= 71
 
 # filter-ssf-mage filter-norarity
 Show
-Class "Staff"
+Class "Staves"
 style-bg-translucent
 Rarity <= Rare
 AreaLevel <= 74
@@ -1784,8 +1780,15 @@ AreaLevel <= 74
 # filter-ssf-summoner filter-norarity
 Show
 Class "Wand"
-Rarity Magic
+Rarity Rare
 style-bg-translucent
+AreaLevel <= 74
+
+# filter-norarity
+Show
+Class "Staves"
+style-bg-translucent
+Rarity Rare
 AreaLevel <= 74
 
 #   [1001] hide low-level bases:
@@ -1806,13 +1809,6 @@ Class "Wands"
 Rarity <= Rare
 AreaLevel >= 71
 
-# filter-norarity
-Show
-Class "Staff"
-style-bg-translucent
-Rarity Rare
-AreaLevel <= 74
-
 # rules for ex advanced bases:
 Hide
 Rarity <= Magic
@@ -1822,7 +1818,7 @@ AreaLevel >= 71
 
 #Hide # todo bug report: "rules with "DropLevel < 17" and lower mistakenly affect Wands / Staves with reqLevel 70+" https://www.pathofexile.com/forum/view-thread/3880752
 #Rarity <= Magic
-#Class "Staff" "Wand"
+#Class "Staves" "Wand"
 #DropLevel <= 60
 #AreaLevel >= 71
 
@@ -2033,15 +2029,20 @@ Rarity Normal
 AreaLevel >= 65
 
 Hide
-Class "One Hand Mace" "One Hand Sword" "Dagger" "Spear" "One Hand Axe" "Flail" "Trap" "Claw"
+Class "Daggers" "Claws"
 Rarity <= Magic
+AreaLevel >= 65
+
+Hide
+Class "Traps" "Flails"
+Rarity <= Rare
 AreaLevel >= 65
 
 #   [1101] caster weapons/offhands:
 
 # filter-ssf-summoner
 Hide
-Class "Staff" "Wand"
+Class "Staves" "Wand"
 Rarity <= Magic
 AreaLevel >= 65
 
@@ -2169,9 +2170,8 @@ AreaLevel >= 65
 
 #   [1201] area level 1–64
 
-
 Hide
-Class "Quiver" "Spears" "Traps" "One Hand Axes" "One Hand Maces" "One Hand Swords" "Flails"
+Class "Traps" "Flails"
 Rarity <= Magic
 AreaLevel > 40
 
@@ -2181,9 +2181,9 @@ Rarity <= Rare
 AreaLevel > 40
 
 Hide
-Class "Quiver" "Spears" "Traps" "One Hand Axes" "One Hand Maces" "One Hand Swords" "Flails"
+Class "Quiver" "Spears" "One Hand Axes" "One Hand Maces" "One Hand Swords"
 Rarity <= Rare
-AreaLevel > 64
+AreaLevel > 40
 
 # filter-ssf-mage filter-norarity
 Show
@@ -2194,7 +2194,7 @@ AreaLevel <= 64
 
 # filter-norarity
 Show
-Class "Staff"
+Class "Staves"
 style-bg-translucent
 Rarity Magic
 AreaLevel <= 64
@@ -2243,13 +2243,18 @@ AreaLevel <= 40
 #   [1203] area level 1–20
 
 Hide
+Class "Quiver" "Spears" "One Hand Axes" "One Hand Maces" "One Hand Swords"
+Rarity <= Magic
+AreaLevel > 20
+
+Hide
 Class "Bows" "Crossbows" "Quarterstaves" "Two Hand Axes" "Two Hand Maces" "Two Hand Swords"
 Rarity <= Magic
 AreaLevel > 20
 
 # filter-ssf-summoner filter-norarity
 Show
-Class "Staff"
+Class "Staves"
 style-bg-translucent
 Rarity Normal
 AreaLevel <= 20
@@ -2623,6 +2628,12 @@ style-orb-div-purple
 Show
 Rarity Unique
 BaseType == "Moulded Mitts" # Hateforge / Gain (1-3) random Charge on reaching Maximum Rage
+DropLevel == 60
+style-orb-div-purple
+
+Show
+Rarity Unique
+BaseType == "Unset Ring" # Bursting Decay / Attacks have added Physical damage equal to 3% of maximum Life [Drops from The Pale Angel at a Corrupted Nexus]
 DropLevel == 60
 style-orb-div-purple
 
@@ -6174,7 +6185,7 @@ AreaLevel < 65
 #   [2202] styles for unknown objects:
 #weapons / offhands / misc: visibility are overridden in higher priority rules
 Hide
-Class "Flask" "Wand" "Staff" "Sceptre" "One Hand Axe" "One Hand Mace" "One Hand Sword" "Dagger" "Quiver" "Foci" "Talismans" "Shield" "Flail" "Claw" "Quarter" "Bow" "Crossbow" "Two Hand Axe" "Two Hand Mace" "Two Hand Sword" "Spear" "Trap" "Buckler"
+Class "Flask" "Wand" "Staves" "Sceptre" "One Hand Axe" "One Hand Mace" "One Hand Sword" "Dagger" "Quiver" "Foci" "Talismans" "Shield" "Flail" "Claw" "Quarter" "Bow" "Crossbow" "Two Hand Axe" "Two Hand Mace" "Two Hand Sword" "Spear" "Trap" "Buckler"
 Rarity <= Rare
 
 #armors: visibility are overridden in higher priority rules
