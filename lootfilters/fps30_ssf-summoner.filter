@@ -2,7 +2,7 @@
 # fps30_ssf-summoner.filter — Path of Exile 2
 #===============================================================================================================
 #
-# VERSION: 	0.5.5-1d (actual for PoE2 v0.5.5 and higher, does not support v0.5.4 and lower)
+# VERSION: 	1.0.0-1 (actual for PoE2 v1.0.0 and higher, does not support v0.5.5 and lower)
 # AUTHOR: 	fpsthirty
 # SOURCE: 	https://github.com/fpsthirty/poe2-lootfilter
 #
@@ -145,7 +145,8 @@
 #   [1907] "Abyss" league: bones
 #   [1908] "Fate of the Vaal" league
 #   [1909] "Return of the Ancients" league
-#   [1910] unknown currency and default styles
+#   [1910] "Conquerors of Wraeclast" league
+#   [1911] unknown currency and default styles
 # [[2000]] Waystones
 #   [2001] distilled waystones
 #   [2002] default styles for waystones
@@ -252,7 +253,7 @@ SetFontSize 45
 
 #   [0302] cheap extra socket / quality:
 Hide
-Class "Shields"
+Class "Tower Shields" "Crest Shields"
 Rarity Normal
 BaseType "Golden Targe"
 Sockets == 2
@@ -363,11 +364,16 @@ PlayEffect Brown
 MinimapIcon 2 Brown Star
 PlayAlertSound 3 300
 
+Show
+Class "Coin"
+BaseType "Prospero's Coin"
+SetBackgroundColor 0 0 0 210
+
 # ------------------
 # extra socket and extra quality:
 
 Show
-Class == "Claws" "Daggers" "Flails" "One Hand Axes" "One Hand Maces" "One Hand Swords" "Sceptres" "Spears" "Wands" "Quivers" "Foci" "Helmets" "Boots" "Gloves" "Shields" "Bucklers"
+Class == "Claws" "Daggers" "Flails" "One Hand Axes" "One Hand Maces" "One Hand Swords" "Sceptres" "Spears" "Wands" "Quivers" "Foci" "Helmets" "Boots" "Gloves" "Tower Shields" "Crest Shields" "Bucklers"
 Corrupted False
 Sockets >= 2
 Quality >= 21
@@ -411,7 +417,7 @@ SetFontSize 45
 
 Show
 Class "Staves"
-BaseType "Ashen Staff" "Gelid Staff" "Voltaic Staff" "Spriggan Staff" "Pyrophyte Staff" "Chiming Staff" "Rending Staff" "Reaping Staff" "Icicle Staff" "Roaring Staff" "Paralysing Staff" "Sanctified Staff" "Dark Staff" "Ravenous Staff" "Permafrost Staff" "Reflecting Staff"
+BaseType "Ashen Staff" "Gelid Staff" "Voltaic Staff" "Pyrophyte Staff" "Chiming Staff" "Rending Staff" "Reaping Staff" "Icicle Staff" "Roaring Staff" "Paralysing Staff" "Sanctified Staff" "Dark Staff" "Ravenous Staff" "Permafrost Staff" "Reflecting Staff"
 Rarity Normal
 Corrupted False
 Sockets >= 3
@@ -571,7 +577,7 @@ SetFontSize 45
 
 Show
 Class "Quarter"
-BaseType "Sinister Quarterstaff" "Dreaming Quarterstaff" "Wyrm Quarterstaff"
+BaseType "Sinister Quarterstaff" "Dreaming Quarterstaff" "Aeonic Quarterstaff"
 Rarity Normal
 Corrupted False
 Sockets >= 3
@@ -669,7 +675,7 @@ SetFontSize 45
 
 Show
 Class "Body"
-BaseType "Champion Cuirass" "Conqueror Plate" "Shrouded Vest" "Smuggler Coat" "Armoured Vest" "Tattered Robe" "Silk Robe" "Altar Robe" "Corvus Mantle" "Wayfarer Jacket" "Ornate Plate" "Vile Robe" "Conjurer Mantle" "Sleek Jacket"
+BaseType "Champion Cuirass" "Conqueror Plate" "Shrouded Vest" "Smuggler Coat" "Adorned Coat" "Tattered Robe" "Silk Robe" "Altar Robe" "Corvus Mantle" "Wayfarer Jacket" "Ornate Plate" "Vile Robe" "Conjurer Mantle" "Sleek Jacket"
 Rarity Normal
 Corrupted False
 Sockets >= 3
@@ -683,7 +689,7 @@ SetFontSize 45
 
 Show
 Class "Helmet"
-BaseType "Viper Cap" "Armoured Cap" "Gold Circlet" "Magus Tiara" "Imperial Greathelm" "Kamasan Tiara" "Ancestral Tiara"
+BaseType "Viper Cap" "Plumed Cap" "Gold Circlet" "Magus Tiara" "Imperial Greathelm" "Kamasan Tiara" "Ancestral Tiara"
 Rarity Normal
 Corrupted False
 Sockets >= 2
@@ -696,7 +702,7 @@ MinimapIcon 0 Purple Star
 SetFontSize 45
 
 Show
-Class "Boots" "Foci" "Gloves" "Helmet" "Shields"
+Class "Boots" "Foci" "Gloves" "Helmet" "Tower Shields" "Crest Shields"
 DropLevel >= 75
 Corrupted False
 Sockets >= 2
@@ -847,7 +853,7 @@ SetFontSize 40
 
 # other
 Show
-Class == "Claws" "Daggers" "Flails" "One Hand Axes" "One Hand Maces" "One Hand Swords" "Sceptres" "Spears" "Wands" "Quivers" "Foci" "Helmets" "Boots" "Gloves" "Shields" "Bucklers"
+Class == "Claws" "Daggers" "Flails" "One Hand Axes" "One Hand Maces" "One Hand Swords" "Sceptres" "Spears" "Wands" "Quivers" "Foci" "Helmets" "Boots" "Gloves" "Tower Shields" "Crest Shields" "Bucklers"
 Corrupted False
 Sockets >= 2
 Rarity <= Rare
@@ -883,7 +889,7 @@ PlayAlertSound 10 200
 SetFontSize 40
 
 Show
-Class "Body" "Helmet" "Boots" "Gloves" "Shields" "Foci" "Talismans" "Wands" "Staves" "Sceptres"
+Class "Body" "Helmet" "Boots" "Gloves" "Tower Shields" "Crest Shields" "Foci" "Talismans" "Wands" "Staves" "Sceptres"
 Quality >= 21
 Rarity <= Rare
 SetBorderColor 200 200 200
@@ -1435,7 +1441,7 @@ MinimapIcon 1 Grey Square
 
 # filter-norarity
 Show
-Class "Body" "Helmet" "Boots" "Gloves" "Shields" "Foci" "Talismans"
+Class "Body" "Helmet" "Boots" "Gloves" "Tower Shields" "Crest Shields" "Foci" "Talismans"
 Quality >= 7
 Rarity <= Rare
 SetBorderColor 200 200 200
@@ -1643,13 +1649,13 @@ MinimapIcon 2 Cyan Circle
 #AreaLevel >= 65
 #
 #Hide
-#Class "Shields"
+#Class "Tower Shields" "Crest Shields"
 #Rarity <= Rare
 #AreaLevel >= 65
 #
 #Hide
 #Rarity <= Rare
-#Class "Body" "Helmet" "Boots" "Gloves" "Shields" "Quiver" "One Hand Mace" "Staves" "Quarter" "Bow" "Crossbow" "Wand" "Sceptre"
+#Class "Body" "Helmet" "Boots" "Gloves" "Tower Shields" "Crest Shields" "Quiver" "One Hand Mace" "Staves" "Quarter" "Bow" "Crossbow" "Wand" "Sceptre"
 #AreaLevel >= 75
 #DropLevel <= 70
 #
@@ -1697,7 +1703,7 @@ MinimapIcon 2 Cyan Circle
 #   [0901] hide low-level bases (<= Rare):
 
 Hide
-Class "Helmet" "Body" "Gloves" "Boots" "Shields"
+Class "Helmet" "Body" "Gloves" "Boots" "Tower Shields" "Crest Shields"
 Rarity <= Rare
 DropLevel <= 60
 AreaLevel >= 75
@@ -1847,13 +1853,13 @@ AreaLevel >= 75
 # AreaLevel >= 75
 # 
 # Hide
-# Class "Shields" "Buckler"
+# Class "Tower Shields" "Crest Shields" "Buckler"
 # BaseType "Tower Shield" "Buckler"
 # Rarity <= Rare
 # AreaLevel >= 75
 # 
 # Hide
-# Class "Shields"
+# Class "Tower Shields" "Crest Shields"
 # BaseType " Targe" "Defender" "Fortress"
 # Rarity <= Rare
 # AreaLevel >= 75
@@ -1964,7 +1970,7 @@ AreaLevel <= 74
 
 #   [1001] hide low-level bases:
 Hide
-Class "Helmet" "Body" "Gloves" "Boots" "Shields"
+Class "Helmet" "Body" "Gloves" "Boots" "Tower Shields" "Crest Shields"
 Rarity <= Magic
 DropLevel <= 60
 AreaLevel >= 71
@@ -2051,13 +2057,13 @@ Rarity <= Rare
 AreaLevel >= 71
 
 Hide
-Class "Shields" "Buckler"
+Class "Tower Shields" "Crest Shields" "Buckler"
 BaseType "Tower Shield" "Buckler"
 Rarity <= Rare
 AreaLevel >= 71
 
 Hide
-Class "Shields"
+Class "Tower Shields" "Crest Shields"
 BaseType " Targe" "Defender" "Fortress"
 Rarity <= Rare
 AreaLevel >= 71
@@ -2321,13 +2327,13 @@ Rarity <= Magic
 AreaLevel >= 65
 
 Hide
-Class "Shields" "Buckler"
+Class "Tower Shields" "Crest Shields" "Buckler"
 BaseType "Tower Shield" "Buckler"
 Rarity <= Magic
 AreaLevel >= 65
 
 Hide
-Class "Shields"
+Class "Tower Shields" "Crest Shields"
 BaseType " Targe" "Defender" "Fortress"
 Rarity <= Magic
 AreaLevel >= 65
@@ -2460,7 +2466,7 @@ Rarity Normal
 SetBackgroundColor 0 0 0 210
 
 Hide
-Class "Shields"
+Class "Tower Shields" "Crest Shields"
 BaseType " Targe" "Tower Shield" "Defender" "Fortress"
 Rarity Normal
 
@@ -2476,7 +2482,7 @@ SetBackgroundColor 0 0 0 210
 
 # filter-norarity
 Show
-Class "Shields" "Buckler"
+Class "Tower Shields" "Crest Shields" "Buckler"
 BaseType "Buckler" " Targe" "Tower Shield" "Defender" "Fortress"
 Rarity Magic Rare
 SetBackgroundColor 0 0 0 210
@@ -2698,7 +2704,7 @@ SetBackgroundColor 0 0 0 210
 # Temporalis, Silk Robe
 # Palm of the Dreamer, Shrine Sceptre
 # Kaom's Heart, Conqueror Plate
-# Alpha's Howl, Armoured Cap
+# Alpha's Howl, Plumed Cap
 # Hateforge, Moulded Mitts
 # Maligaro's Virtuosity, Fine Bracers
 # Death Articulated, Ornate Gauntlets
@@ -2723,7 +2729,7 @@ SetBackgroundColor 0 0 0 210
 # The Gnashing Sash, Wide Belt
 # Headhunter, Heavy Belt
 # Mageblood, Utility Belt
-# Hyrri's Ire, Armoured Vest
+# Hyrri's Ire, Adorned Coat
 # Atziri's Splendour, Sacrificial Regalia
 # Atziri's Contempt, Pronged Spear
 # Flesh Crucible, Diamond
@@ -2738,7 +2744,7 @@ SetBackgroundColor 0 0 0 210
 
 Show
 Rarity Unique
-BaseType == "Incense Relic" "Armoured Cap" "Sacred Focus" "Ornate Gauntlets" "Fine Bracers" "Golden Charm" "Silver Charm" "Lattice Sandals" "Conqueror Plate" "Intricate Crest Shield" "Timeless Jewel" "Ruby" "Emerald" "Armoured Vest" "Pronged Spear" "Two-Stone Ring" "Morning Star" "Runic Fork" "Runemastered Runic Fork" "Grand Spear"
+BaseType == "Incense Relic" "Plumed Cap" "Sacred Focus" "Ornate Gauntlets" "Fine Bracers" "Golden Charm" "Silver Charm" "Lattice Sandals" "Conqueror Plate" "Intricate Crest Shield" "Timeless Jewel" "Ruby" "Emerald" "Adorned Coat" "Pronged Spear" "Two-Stone Ring" "Morning Star" "Runic Fork" "Runemastered Runic Fork" "Grand Spear"
 SetTextColor 146 53 152 255
 SetBorderColor 146 53 152 255
 SetBackgroundColor 255 255 255 255
@@ -4283,7 +4289,7 @@ PlayEffect Brown
 # uniques with extra socket
 Show
 Rarity == Unique
-Class == "Claws" "Daggers" "Flails" "One Hand Axes" "One Hand Maces" "One Hand Swords" "Sceptres" "Spears" "Wands" "Quivers" "Foci" "Helmets" "Boots" "Gloves" "Shields" "Bucklers"
+Class == "Claws" "Daggers" "Flails" "One Hand Axes" "One Hand Maces" "One Hand Swords" "Sceptres" "Spears" "Wands" "Quivers" "Foci" "Helmets" "Boots" "Gloves" "Tower Shields" "Crest Shields" "Bucklers"
 Corrupted False
 Sockets >= 2
 SetFontSize 40
@@ -4310,7 +4316,7 @@ MinimapIcon 2 Brown Star
 ## weapons:
 Show
 Rarity Unique
-BaseType == "Spiked Club" "Pointed Maul" "Totemic Greatclub" "Winged Spear" "Barbed Spear" "Helix Spear" "Crescent Quarterstaff" "Wyrm Quarterstaff" "Siphoning Wand" "Permafrost Staff" "Crude Bow" "Recurve Bow" "Composite Bow" "Dualstring Bow" "Heavy Bow" "Tense Crossbow" "Fanatic Bow" "Reflecting Staff" "Penetrating Quiver" "Familial Talisman" "Vicious Talisman" "Desolate Crossbow" "Heavy Bow" "Perching Staff" "Trarthan Cannon" "Warding Quarterstaff" "Twisted Wand"
+BaseType == "Spiked Club" "Pointed Maul" "Totemic Greatclub" "Winged Spear" "Barbed Spear" "Helix Spear" "Crescent Quarterstaff" "Aeonic Quarterstaff" "Siphoning Wand" "Permafrost Staff" "Crude Bow" "Recurve Bow" "Composite Bow" "Dualstring Bow" "Heavy Bow" "Tense Crossbow" "Fanatic Bow" "Reflecting Staff" "Penetrating Quiver" "Familial Talisman" "Vicious Talisman" "Desolate Crossbow" "Heavy Bow" "Perching Staff" "Trarthan Cannon" "Warding Quarterstaff" "Twisted Wand"
 SetBackgroundColor 0 0 0 210
 SetBorderColor 255 140 0 255
 PlayEffect Brown
@@ -4536,6 +4542,17 @@ SetBackgroundColor 65 20 80 200
 PlayAlertSound 2 300
 MinimapIcon 1 White Square
 SetFontSize 40
+
+Show
+Class == "Pinnacle Keys" # from homm-league
+BaseType == "Sevira's First Signet" "Sevira's Second Signet" "Sevira's Third Signet"
+SetTextColor 255 205 113
+SetBorderColor 255 140 0 255
+SetBackgroundColor 65 20 80 200
+PlayAlertSound 2 300
+MinimapIcon 1 Orange Square
+SetFontSize 40
+PlayEffect Pink
 
 Show
 Class == "Pinnacle Keys" # from Matriarch & Patriarch
@@ -5885,7 +5902,7 @@ SetFontSize 40
 
 Show
 Class == "Augment" #todo+: раскидать по тирам после релиза этих соулкоров
-BaseType "Jiquani's Soul Core of Automation" "Jiquani's Soul Core of Malediction" "Jiquani's Soul Core of Targeting" "Jiquani's Soul Core of Rallying" "Jiquani's Soul Core of Radiance" "Jiquani's Soul Core of Severing" "Jiquani's Soul Core of Rippling" "Jiquani's Soul Core of Quaking" "Jiquani's Soul Core of Munitions" "Jiquani's Soul Core of Snares" "Jiquani's Soul Core of Abundance" "Jiquani's Soul Core of Squalls" "Jiquani's Soul Core of Thundering" "Atziri's Soul Core of Devotion" "Atziri's Soul Core of Vitality" "Atziri's Soul Core of Alacrity" "Atziri's Soul Core of Inoculation"
+BaseType "Jiquani's Soul Core of Automation" "Jiquani's Soul Core of Malediction" "Jiquani's Soul Core of Targeting" "Jiquani's Soul Core of Rallying" "Jiquani's Soul Core of Radiance" "Jiquani's Soul Core of Severing" "Jiquani's Soul Core of Rippling" "Jiquani's Soul Core of Quaking" "Jiquani's Soul Core of Munitions" "Jiquani's Soul Core of Snares" "Jiquani's Soul Core of Abundance" "Jiquani's Soul Core of Squalls" "Jiquani's Soul Core of Thundering" "Atziri's Soul Core of Devotion" "Atziri's Soul Core of Vitality" "Atziri's Soul Core of Alacrity" "Atziri's Soul Core of Inoculation" "Soul Core of Vizoma"
 SetTextColor 255 207 132
 SetBorderColor 255 207 132
 SetBackgroundColor 222 102 204
@@ -7148,7 +7165,42 @@ PlayEffect White
 MinimapIcon 2 Cyan Circle
 SetFontSize 40
 
-#   [1910] unknown currency and default styles
+#   [1910] "Conquerors of Wraeclast" league
+
+# Show
+# Class "Currency"
+# BaseType 
+# SetTextColor 146 53 152 255
+# SetBorderColor 146 53 152 255
+# SetBackgroundColor 255 255 255 255
+# PlayAlertSound 6 300
+# PlayEffect Purple
+# MinimapIcon 0 Purple Star
+# SetFontSize 45
+
+# Show
+# Class "Currency"
+# BaseType 
+# SetTextColor 255 0 0 255
+# SetBorderColor 255 0 0 255
+# SetBackgroundColor 255 255 255 255
+# PlayAlertSound 6 300
+# PlayEffect Red
+# MinimapIcon 0 Red Star
+# SetFontSize 45
+
+Show
+Class "Currency"
+BaseType "Crimson Iron" "Sanguine Iron" "Sovereign Iron" "Crimson Copper" "Scarlet Hide" "Incurable Hide" "Undying Hide" "Crimson Leather" "Vermilion Gold" "Auric Gold" "Eternal Gold" "Crimson Silver" "Raw Bloodstone" "Bloodvial of Komaki" "Bloodvial of Eldra" "Bloodvial of Rithva" "Bloodvial of Sevira" "Mark of Silas"
+SetTextColor 255 207 132
+SetBackgroundColor 124 25 22 200
+SetBorderColor 77 27 27
+SetFontSize 40
+PlayAlertSound 2 200
+PlayEffect Red Temp
+MinimapIcon 1 Red Circle
+
+#   [1911] unknown currency and default styles
 
 Show
 Class "Currency"
